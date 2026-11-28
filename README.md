@@ -52,15 +52,7 @@ I enjoy solving complex analytical problems at the intersection of epidemiology,
 
 ---
 
-##  Current Focus
 
-- Clinical research analytics
-- Biomedical data integration
-- Disease registry development
-- AI in healthcare
-- Reproducible research workflows
-
----
 
 *Thank you for visiting my GitHub. More projects and documentation will be added as I continue building and sharing my work.
 
