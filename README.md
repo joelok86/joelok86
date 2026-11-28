@@ -1,4 +1,4 @@
-# Hi, I'm Jyothi Lokanadham
+# Hi, I'm Jyothi Sri Lokanadham
 
 ## Epidemiologist 
 
